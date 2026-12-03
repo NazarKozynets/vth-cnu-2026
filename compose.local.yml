@@ -1,0 +1,12 @@
+services:
+  roster-db:
+    ports: !override
+      - '127.0.0.1:15432:5432'
+  analytics-db:
+    ports: !override
+      - '127.0.0.1:15433:5432'
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 10.247.31.0/24

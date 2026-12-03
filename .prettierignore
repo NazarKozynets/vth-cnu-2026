@@ -1,0 +1,9 @@
+**/node_modules/
+**/build/
+**/dist/
+**/.gradle/
+**/.micronaut/
+.git/
+.runtime/
+**/package-lock.json
+frontend/src/assets/agents-seed.json

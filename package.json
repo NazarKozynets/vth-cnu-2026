@@ -1,0 +1,11 @@
+{
+  "name": "valorant-tactical-hub-tools",
+  "private": true,
+  "scripts": {
+    "format": "node scripts/format-code.mjs",
+    "format:check": "node scripts/format-code.mjs --check"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}
